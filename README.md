@@ -16,42 +16,48 @@ I enjoy learning new technologies, solving programming problems, and building pr
 - 🌱 Currently improving my programming and development skills
 - 🤝 Open to learning, collaboration, and new opportunities
 -📫 Reach me at siddhimulik2004@gmail.com or [Linkrdin ](https://www.linkedin.com/in/siddhi-mulik-84144328b/)
+
 ---
 
 ### 🛠️ Technical Skills
 
 **Programming Languages**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python](https://skillicons.dev/icons?i=c,cpp,java,python)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
+</p>
 
 **Web Technologies**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
 **Database & Query Languages**
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,postgres](https://skillicons.dev/icons?i=mysql,sqlite,postgres)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres" />
+</p>
 
 **Python Libraries**
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)" /> \</p>
-
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
+</p>
 
 **Tools & Development Platforms**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio](https://skillicons.dev/icons?i=git,github,vscode,androidstudio)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
+</p>
 
 **Operating Systems**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux](https://skillicons.dev/icons?i=linux)" />
-\</p>
-
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux" />
+</p>
 
 ---
 
